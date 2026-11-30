@@ -20,7 +20,6 @@ int main(){
 	
 	printArray(arr, total_elms);
 	
-	// reverse an array
 	int p1 = 0, p2 = total_elms - 1;
 	while(p1 < p2){
 		swap(arr[p1], arr[p2]);
@@ -34,7 +33,6 @@ int main(){
     int B[r][c] = {{1, 2, 3}, {4, 5, 6}, {7, 8, 9}};
     int res[r][c];
 	
-	// matrix multiplication
     for(int i = 0; i < r; i++){
         for(int j = 0; j < c; j++){
             int sum = 0;
@@ -49,7 +47,6 @@ int main(){
         printArray(res[i], c);
     }
     
-    // transpose of matrix
     int t[c][r];
     for(int i = 0; i < c; i++){
     	for(int j =0; j < r; j++){

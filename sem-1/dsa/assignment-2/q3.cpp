@@ -1,11 +1,3 @@
-/*
-Design the Logic to Find a Missing Number in a Sorted Array. =
-Given an array of n-1 distinct integers in the range of 1 to n, find the missing number in it in a Sorted Array 
-(a) Linear time 
-(b) Using binary search. 
-*/
-
-
 #include <iostream>
 
 using namespace std;
@@ -35,10 +27,8 @@ int logTimeMissingNumber(int arr[], int left, int right){
 	}
 }
 
-
 int main(){
 	int arr[] = {1, 2, 3, 4, 6};
-//	int missing = linearTimeMissingNumber(arr, 6);
 	int missing = logTimeMissingNumber(arr, 0, 6);
 	
 	cout << "In array missing number is " << missing;

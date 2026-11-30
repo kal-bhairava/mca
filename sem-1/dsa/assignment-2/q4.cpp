@@ -1,12 +1,3 @@
-/*
-String Related Programs
-(a) Write a program to concatenate one string to another string.
-(b) Write a program to reverse a string.
-(c) Write a program to delete all the vowels from the string.
-(d) Write a program to sort the strings in alphabetical order.
-(e) Write a program to convert a character from uppercase to lowercase. 
-*/
-
 #include <iostream>
 #include <algorithm>
 
@@ -69,9 +60,9 @@ void sort(char str[], int len){
 }
 
 void upper(char str[], int length){
-	int lower_min = int('a'); // 97
-    int lower_max = int('z'); // 122
-    int upper_min = int('A'); // 65
+	int lower_min = int('a');
+    int lower_max = int('z');
+    int upper_min = int('A');
 	
 	for(int i = 0; i < length; i++){
         if(str[i] >= lower_min && str[i] <= lower_max){
@@ -81,10 +72,10 @@ void upper(char str[], int length){
 }
 
 void lower(char str[], int length){
-	int lower_min = int('a'); // 97
-    int lower_max = int('z'); // 122
-    int upper_min = int('A'); // 65
-    int upper_max = int('Z'); // 90
+	int lower_min = int('a');
+    int lower_max = int('z');
+    int upper_min = int('A');
+    int upper_max = int('Z');
 	
 	for(int i = 0; i < length; i++){
         if(str[i] >= upper_min && str[i] <= upper_max){

@@ -1,7 +1,3 @@
-/*
-Implement the binary search algorithm regarded as a fast search algorithm with run-time complexity of ?(log n) in comparison to the Linear Search.
-*/
-
 #include <iostream>
 #define MAX 100
 
